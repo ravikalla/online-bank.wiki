@@ -1,5 +1,5 @@
 Welcome to the online-bank wiki!
-
+![Online Bank application](https://github.com/ravikalla/images/blob/master/online-bank/9.png)
 ## Application features -
 1. Money deposit and withdrawal
 2. Transfer money between our own Savings and Checkings account
