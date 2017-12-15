@@ -35,11 +35,19 @@ In all the above 3 CI techniques, BDD Tests were set to run before build starts.
 * Click on "Add New Instance" button to create a new VirtualMachine. You will see a linux console on the right hand side of the window.
 * In the console, you can start the "Online Bank" application by executing below commands
 * Start "MySQL" database
-`docker run --detach --name=bankmysql --env="MYSQL_ROOT_PASSWORD=root" -p 3306:3306 mysql`
+```
+docker run --detach --name=bankmysql --env="MYSQL_ROOT_PASSWORD=root" -p 3306:3306 mysql
+```
 * Download the application code that has SQL scripts in it -
-`git clone https://github.com/ravikalla/online-bank.git`
+```
+git clone https://github.com/ravikalla/online-bank.git
+```
 * Execute SQL scripts in MySQL server -
-`cd online-bank
-docker exec -i bankmysql mysql -uroot -proot < sql_dump/onlinebanking.sql`
+```
+cd online-bank
+docker exec -i bankmysql mysql -uroot -proot < sql_dump/onlinebanking.sql
+```
 * Start the application using its Docker Image -
-`docker run --detach -p 8080:8080 --link bankmysql:localhost -t ravikalla/online-bank:latest`
+```
+docker run --detach -p 8080:8080 --link bankmysql:localhost -t ravikalla/online-bank:latest
+```
