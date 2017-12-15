@@ -23,12 +23,12 @@ docker exec -i bankmysql mysql -uroot -proot < sql_dump/onlinebanking.sql
 ![Run SQL scripts in MySQL server](https://github.com/ravikalla/images/blob/master/online-bank/5.png)
 * Start the application using its Docker Image from DockerHub -
 ```
-docker run --detach -p 8080:8080 --link bankmysql:localhost -t ravikalla/online-bank:latest
+docker run --detach -p 8888:8888 --link bankmysql:localhost -t ravikalla/online-bank:latest
 ```
 ![Start the application](https://github.com/ravikalla/images/blob/master/online-bank/6.png)
-* Notice that the link of port 8080 is enabled at the top of the page as the application started in previous step.
-![See 8080 port enabled ](https://github.com/ravikalla/images/blob/master/online-bank/7.png)
-* Click 8080 link in above screen to open the application -
+* Notice that the link of port 8888 is enabled at the top of the page as the application started in previous step.
+![See 8888 port enabled ](https://github.com/ravikalla/images/blob/master/online-bank/7.png)
+* Click 8888 link in above screen to open the application -
 ![Open the application](https://github.com/ravikalla/images/blob/master/online-bank/8.png)
 * Login with the default credentials "Admin/password" in above screen
 * You will log into the application home screen -
