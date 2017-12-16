@@ -32,6 +32,6 @@ docker run --detach -p 8888:8888 --link bankmysql:localhost -t ravikalla/online-
 ![Open the application](https://github.com/ravikalla/images/blob/master/online-bank/8.png)
 * Login with the default credentials "Admin/password" in above screen
 * You will log into the application home screen -
-![Open the application](https://github.com/ravikalla/images/blob/master/online-bank/8.png)
+![Open the application](https://github.com/ravikalla/images/blob/master/online-bank/9.png)
 
 #### Congrats! Your application is up and running.
