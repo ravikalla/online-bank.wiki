@@ -1,5 +1,7 @@
 ## Easy to deploy the application online -
 [Docker Playground](https://labs.play-with-docker.com) is a free IaaS(InfrastructureAsAService) platform where you can freely create many virtual machines easily. It is very simple to use as the console can be accessed from the browser. Each virtual machine supports Docker and Git by default.
+
+### Steps:
 * Login to "[Docker Playground](https://labs.play-with-docker.com)" (You have to signup for the first time)
 ![Docker Playground](https://github.com/ravikalla/images/blob/master/online-bank/1.png)
 * Click on "Add New Instance" button to create a new VirtualMachine. You will see a linux console on the right hand side of the window.
