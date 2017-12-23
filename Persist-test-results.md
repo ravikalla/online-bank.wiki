@@ -1,16 +1,15 @@
-GitHub has a feature called [GitHubPages](https://pages.github.com) using which we can host any web pages. 
+GitHub provides a utility called [GitHubPages](https://pages.github.com) - in which we can host any static web pages. 
 
 Any HTML pages pushed to "gh-pages" branch of a GitHub repository can be accessed using the URL - **http://\<Git UserName\>.github.io/\<Repository Name\>** (Eg: [http://ravikalla.github.io/online-bank](http://ravikalla.github.io/online-bank/extent-report.html))
 
-Application build happens in [TravisCI](https://travis-ci.org/ravikalla/online-bank) ![Build Status](https://travis-ci.org/ravikalla/online-bank.svg?branch=master) and the test reports are generated in the same TravisCI server before the build.
+For Online-Bank application, build happens in [TravisCI](https://travis-ci.org/ravikalla/online-bank) ![Build Status](https://travis-ci.org/ravikalla/online-bank.svg?branch=master) and the test reports are generated in the same TravisCI server during the build process.
 
-These test reports are uploaded to "[gh-pages](https://github.com/ravikalla/online-bank/tree/gh-pages)" branch in [Online-Bank](https://github.com/ravikalla/online-bank) project.
+In the file [.travis.yml](https://github.com/ravikalla/online-bank/blob/master/.travis.yml#L14), it is configured to push the generated test reports to "[gh-pages](https://github.com/ravikalla/online-bank/tree/gh-pages)" branch once the build is complete.
 
 <img src="https://github.com/ravikalla/images/blob/master/online-bank/gh-pages-branch.png" width="30%" height="30%">
 
-In the file [.travis.yml](https://github.com/ravikalla/online-bank/blob/master/.travis.yml#L14), it is configured to push the test reports to "[gh-pages](https://github.com/ravikalla/online-bank/tree/gh-pages)" branch.
 
-So, you can access test reports generated in TravisCI server using below links -
+Once these test reports are uploaded to "[gh-pages](https://github.com/ravikalla/online-bank/tree/gh-pages)" branch in [Online-Bank](https://github.com/ravikalla/online-bank) project, you can access various reports online using below links -
 
 1. Extent Report that has Cucumber Test Results - [https://ravikalla.github.io/online-bank/extent-report.html](https://ravikalla.github.io/online-bank/extent-report.html)
 
