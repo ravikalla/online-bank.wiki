@@ -9,7 +9,7 @@
 * In the console, you can start the "Online Bank" application by executing below commands
 * Start "MySQL" database
 ```
-docker run --detach --name=bankmysql --env="MYSQL_ROOT_PASSWORD=root" -p 3306:3306 mysql
+docker run --detach --name=bankmysql --env="MYSQL_ROOT_PASSWORD=root" -p 3306:3306 mysql:5.7.22
 ```
 ![Start MySQL server](https://github.com/ravikalla/images/blob/master/online-bank/3.png)
 * Download the application code that has SQL scripts in it -
